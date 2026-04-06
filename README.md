@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Alif Nur Rachman</h1>
-<h3 align="center">Frontend Web Developer | UI/UX Designer | Assistant Lecturer</h3>
+<h3 align="center">Frontend Web Developer | UI/UX Designer</h3>
 
 <p align="center">
   💻 Passionate about Web Development & UI/UX Design <br/>
