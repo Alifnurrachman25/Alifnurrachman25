@@ -3,7 +3,7 @@
 </p>
 
 
-<h1 align="center">Hi 👋, I'm Alif Rachman</h1>
+<h1 align="center">Hi 👋, I'm Alif Nur Rachman</h1>
 <h3 align="center">Frontend Web Developer from Indonesia 🇮🇩</h3>
 
 <p align="center">
@@ -17,7 +17,8 @@
 - 🎓 Best Graduate 2025 - Information Technology  
 - 🌱 Currently learning **Next.js, TypeScript, and UI/UX Design**  
 - 💡 Interested in **Frontend Development & Web Performance**  
-- 🎯 Goal: Becoming a professional **Frontend Engineer**  
+- 🎯 Goal: Becoming a professional **Frontend Engineer**
+- 🏡 Domicile : Base in Balikpapan
 
 ---
 
@@ -42,7 +43,6 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alifnurrachman25&show_icons=true&theme=tokyonight" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=alifnurrachman25&theme=tokyonight" />
 </p>
 
@@ -64,9 +64,9 @@
 ## 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/USERNAME_KAMU" target="_blank">LinkedIn</a> |
-  <a href="https://instagram.com/USERNAME_KAMU" target="_blank">Instagram</a> |
-  <a href="mailto:emailkamu@gmail.com">Email</a>
+  <a href="https://linkedin.com/in/alif-nur-rachman" target="_blank">LinkedIn</a> |
+  <a href="https://instagram.com/alifnur._" target="_blank">Instagram</a> |
+  <a href="mailto:alifnurrachman25@gmail.com">Email</a>
 </p>
 
 ---
