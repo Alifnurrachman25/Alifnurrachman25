@@ -14,7 +14,7 @@
 <p align="center">
   <a href=https://portofolio-alif-three.vercel.app/>Portofolio</a>
 </p>
----
+
 
 ## 🚀 About Me
 - 🎓 Bachelor of Information Technology – Universitas Muhammadiyah Yogyakarta (GPA 3.87/4.00)  
