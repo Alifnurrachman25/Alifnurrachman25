@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href=https://portofolio-alif-three.vercel.app/>Portofolio</a>
+  <a href=https://alifnr-portofolio.netlify.app/>Portofolio</a>
 </p>
 
 
